@@ -39,6 +39,8 @@ Services
 
 News
 ============
+<img src="https://panpan-zhang.com/images/calendar-icon.png" width="30" height="30"> <span style="color:blue; font-family:'Courier New';">**12-8-2026:**</span> Our clinical paper "Delayed Blood Arrival Connections to Cerebral Arterial Dilatation and White Matter Hyperintensity Burden" has been accepted for publication in ***Journal of Cerebral Blood Flow and Metabolism*** (in press).
+
 <img src="https://panpan-zhang.com/images/calendar-icon.png" width="30" height="30"> <span style="color:blue; font-family:'Courier New';">**10-22-2026:**</span> Our application paper "Fixel-based Analysis Identifies Selective Vulnerability of Non-dominant Fiber Populations in Aging and Mild Cognitive Impairment" has been accepted for publication in ***Brain Structure and Function*** (in press).
 
 <img src="https://panpan-zhang.com/images/calendar-icon.png" width="30" height="30"> <span style="color:blue; font-family:'Courier New';">**10-14-2026:**</span> Our method paper "Covariate Connectivity Combined Clustering for Weighted Networks" has been accepted for publication in ***Physica A: Statistical Mechanics and its Applications*** (in press).
