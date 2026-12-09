@@ -5,7 +5,7 @@ author_profile: true
 ---
 
 <style>
-.research-team { --team-accent: #087f83; }
+.research-team { --team-accent: #011F5B; }
 .research-team .team-intro { max-width: 65ch; margin-bottom: 2rem; }
 .research-team .team-section { margin-top: 2.5rem; }
 .research-team .team-section > h2 { margin-bottom: 1.5rem; }
@@ -35,7 +35,7 @@ author_profile: true
 </style>
 
 <div class="research-team">
-<p class="team-intro">I am fortunate to mentor and collaborate with talented students and trainees. Meet our current team and former students, and explore the research and software we have developed together.</p>
+<p class="team-intro">I am fortunate to mentor and collaborate with talented students and trainees.</p>
 
 <section class="team-section" aria-labelledby="current-students">
 <h2 id="current-students">Current Students</h2>
