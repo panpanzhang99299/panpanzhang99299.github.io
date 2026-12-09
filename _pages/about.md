@@ -24,9 +24,7 @@ redirect_from:
   padding-bottom: .5rem;
   border-bottom: 1px solid var(--home-rule);
 }
-.academic-home a,
-.academic-home a:visited {
-  color: var(--home-accent);
+.academic-home a {
   text-decoration: underline;
   text-underline-offset: .18em;
   text-decoration-thickness: 1px;
