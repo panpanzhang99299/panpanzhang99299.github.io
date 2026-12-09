@@ -81,13 +81,13 @@ author_profile: true
 
 <p><strong>wdnet</strong> is an R package for weighted and directed network analysis. The package is publicly available on <a href="https://cran.r-project.org/web/packages/wdnet/index.html">CRAN</a>, with source code on <a href="https://github.com/Yelie-Yuan/wdnet">GitHub</a>.</p>
 
-<p class="software-award"><strong>Software recognition:</strong> wdnet received an honorable mention in the 2023 <a href="https://community.amstat.org/jointscsg-section/awards/john-m-chambers">John M. Chambers Statistical Software Award</a>, presented by the ASA Section on Statistical Computing.</p>
+<p class="software-award"><strong>Software recognition:</strong> wdnet received an honorable mention in the 2023 <a href="https://community.amstat.org/jointscsg-section/awards/john-m-chambers"><strong>John M. Chambers Statistical Software Award</strong></a>, presented by the ASA Section on Statistical Computing.</p>
 
 <h3>References</h3>
 <ol class="software-references">
   <li>Yuan, Y., Yan, J. and <strong>Zhang, P.</strong> (2021). Assortativity measures for weighted and directed networks. <em>Journal of Complex Networks</em>, <strong>9</strong>(2), cnab017. <a href="https://doi.org/10.1093/comnet/cnab017">DOI</a></li>
   <li><strong>Zhang, P.</strong>, Wang, T. and Yan, J. (2022). PageRank centrality and algorithms for weighted, directed networks. <em>Physica A: Statistical Mechanics and its Applications</em>, <strong>586</strong>, 126438. <a href="https://doi.org/10.1016/j.physa.2021.126438">DOI</a></li>
-  <li>Wang, T., Yan, J., Yuan, Y. and <strong>Zhang, P.</strong> (2022). Generating directed networks with predetermined assortativity measures. <em>Statistics and Computing</em>, <strong>32</strong>(5), 91. <a href="https://doi.org/10.1007/s11222-022-10161-8">DOI</a><span class="software-note"><em>Equal contribution.</em></span></li>
+  <li>Wang, T., Yan, J., Yuan, Y. and <strong>Zhang, P.</strong> (2022). Generating directed networks with predetermined assortativity measures. <em>Statistics and Computing</em>, <strong>32</strong>(5), 91. <a href="https://doi.org/10.1007/s11222-022-10161-8">DOI</a><span class="software-note"><strong><em>(Equal contribution)</em></strong></span></li>
   <li>Yuan, Y., Wang, T., Yan, J. and <strong>Zhang, P.</strong> (2023). Generating general preferential attachment networks with R package wdnet. <em>Journal of Data Science</em>, <strong>21</strong>(3), 538–556. <a href="https://doi.org/10.6339/23-JDS1110">DOI</a></li>
   <li>Yuan, Y., Yan, J. and <strong>Zhang, P.</strong> (2024). A strength and sparsity preserving algorithm for generating weighted, directed networks with predetermined assortativity. <em>Physica A: Statistical Mechanics and its Applications</em>, <strong>638</strong>, 129634. <a href="https://doi.org/10.1016/j.physa.2024.129634">DOI</a></li>
 </ol>
@@ -127,7 +127,7 @@ author_profile: true
 </div>
 <!-- badges: end -->
 
-<p><strong>grasps</strong> (Groupwise Regularized Adaptive Sparse Precision Solution) is an R package for estimating sparse precision matrices in Gaussian graphical models. It combines element-wise and group-wise regularization to support high-dimensional network inference with known group structure.</p>
+<p><strong>grasps</strong> is an R package for estimating sparse precision matrices in Gaussian graphical models. It combines element-wise and group-wise regularization to support high-dimensional network inference with known group structure.</p>
 
 <p>The package supports lasso, adaptive lasso, and non-convex penalties, including SCAD and MCP, with ADMM-based optimization. It is publicly available on <a href="https://cran.r-project.org/package=grasps">CRAN</a>, with source code on <a href="https://github.com/Carol-seven/grasps">GitHub</a> and tutorials on the <a href="https://shiying-xiao.com/grasps/">package website</a>.</p>
 
