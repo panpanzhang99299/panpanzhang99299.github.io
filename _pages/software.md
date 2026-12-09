@@ -98,6 +98,7 @@ author_profile: true
 
 <!-- badges: start -->
 <div class="software-badges" aria-label="ionet package status">
+  <a href="https://github.com/Carol-seven/ionet/actions/workflows/R-CMD-check.yaml"><img src="https://github.com/Carol-seven/ionet/actions/workflows/R-CMD-check.yaml/badge.svg" alt="ionet R-CMD-check status" loading="lazy"></a>
   <a href="https://cran.r-project.org/package=ionet"><img src="https://www.r-pkg.org/badges/version-last-release/ionet" alt="ionet CRAN release" loading="lazy"></a>
   <a href="https://cran.r-project.org/web/checks/check_results_ionet.html"><img src="https://badges.cranchecks.info/summary/ionet.svg" alt="ionet CRAN check results" loading="lazy"></a>
   <a href="https://cran.r-project.org/package=ionet"><img src="https://cranlogs.r-pkg.org/badges/grand-total/ionet" alt="ionet total CRAN downloads" loading="lazy"></a>
@@ -119,6 +120,7 @@ author_profile: true
 
 <!-- badges: start -->
 <div class="software-badges" aria-label="grasps package status">
+  <a href="https://github.com/Carol-seven/grasps/actions/workflows/R-CMD-check.yaml"><img src="https://github.com/Carol-seven/grasps/actions/workflows/R-CMD-check.yaml/badge.svg" alt="grasps R-CMD-check status" loading="lazy"></a>
   <a href="https://cran.r-project.org/package=grasps"><img src="https://www.r-pkg.org/badges/version-last-release/grasps" alt="grasps CRAN release" loading="lazy"></a>
   <a href="https://cran.r-project.org/web/checks/check_results_grasps.html"><img src="https://badges.cranchecks.info/summary/grasps.svg" alt="grasps CRAN check results" loading="lazy"></a>
   <a href="https://cran.r-project.org/package=grasps"><img src="https://cranlogs.r-pkg.org/badges/grand-total/grasps" alt="grasps total CRAN downloads" loading="lazy"></a>
@@ -129,10 +131,7 @@ author_profile: true
 
 <p>The package supports lasso, adaptive lasso, and non-convex penalties, including SCAD and MCP, with ADMM-based optimization. It is publicly available on <a href="https://cran.r-project.org/package=grasps">CRAN</a>, with source code on <a href="https://github.com/Carol-seven/grasps">GitHub</a> and tutorials on the <a href="https://shiying-xiao.com/grasps/">package website</a>.</p>
 
-<h3>References</h3>
-<ol class="software-references">
-  <li>Xiao, S., Yan, J. and <strong>Zhang, P.</strong> (2026). <em>grasps: Groupwise Regularized Adaptive Sparse Precision Solution.</em> R package version 0.1.3. <a href="https://doi.org/10.32614/CRAN.package.grasps">DOI</a></li>
-</ol>
 </section>
 
 </div>
+
