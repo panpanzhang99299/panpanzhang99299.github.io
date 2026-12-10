@@ -3,14 +3,14 @@ title: "Regional and sectoral structures of the Chinese economy: A network persp
 collection: publications
 permalink: /publication/wang2021regional
 excerpt: 'In this paper, we utilize network analysis tools to analyze the regional and sectoral structure of the Chinese economy 
-with the multi-regional input-output tables of China in 2007 and 2012. We respectively carry out global, regional and local analyses
-to uncover a few interesting and telling insights.'
+  with the multi-regional input-output tables of China in 2007 and 2012. We respectively carry out global, regional and local analyses
+  to uncover a few interesting and telling insights.'
 date: 2021-06-22
 venue: 'Physica A: Statistical Mechanics and its Applications'
 paperurl: 'https://doi.org/10.1016/j.physa.2021.126196'
 citation: 'Wang, T., Xiao, S., Yan, J. and Zhang, P. (2021). 
-&quot;Regional and sectoral structures of the Chinese economy: A network perspective from multi-regional input–output tables.&quot; 
-<i>Physica A: Statistical Mechanics and its Applications</i>, <b>581</b>, 126196.'
+  &quot;Regional and sectoral structures of the Chinese economy: A network perspective from multi-regional input–output tables.&quot;
+  <i>Physica A: Statistical Mechanics and its Applications</i>, <b>581</b>, 126196.'
 ---
 A multi-regional input–output table (MRIOT) containing the transactions among the region-sectors in an economy defines a weighted and directed network. 
 Using network analysis tools, we analyze the regional and sectoral structure of the Chinese economy with the province-sector MRIOTs of China in 2007 and 2012. 

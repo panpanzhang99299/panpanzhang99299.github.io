@@ -3,13 +3,13 @@ title: "Generating directed networks with predetermined assortativity measures"
 collection: publications
 permalink: /publication/wang2022generating
 excerpt: 'In this paper, we proposed an efficient algorithm, called DiDPR, for generating directed networks with predetermined (directed) assortativity measures. The performance assessment of the proposed algorithm was done through 
-extensive simulations and the application to a Facebook wall post social network. The implementation of DiDPR is available in an R package [wdnet](https://CRAN.R-project.org/package=wdnet).'
+  extensive simulations and the application to a Facebook wall post social network. The implementation of DiDPR is available in an R package [wdnet](https://CRAN.R-project.org/package=wdnet).'
 date: 2022-10-10
 venue: 'Statistics and Computing'
 paperurl: 'https://doi.org/10.1007/s11222-022-10161-8'
 citation: 'Wang, T., Yan, J., Yuan, Y. and Zhang, P. (2022). 
-&quot;Generating directed networks with predetermined assortativity measures.&quot; 
-<i>Statistics and Computing</i>, <b>91</b>(5), 91.'
+  &quot;Generating directed networks with predetermined assortativity measures.&quot;
+  <i>Statistics and Computing</i>, <b>91</b>(5), 91.'
 ---
 Assortativity coefficients are important metrics to analyze both directed and undirected networks. In general, it is not guaranteed that the fitted model will always agree with the assortativity coefficients 
 in the given network, and the structure of directed networks is more complicated than the undirected ones. Therefore, we provide a remedy by proposing a degree-preserving rewiring algorithm, called DiDPR, for 

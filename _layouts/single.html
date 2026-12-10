@@ -17,7 +17,7 @@ layout: default
 <div id="main" role="main">
   {% include sidebar.html %}
 
-  <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
+  <article class="page{% if page.collection == 'publications' %} publication-detail{% endif %}" itemscope itemtype="http://schema.org/CreativeWork">
     {% if page.title %}<meta itemprop="headline" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
     {% if page.excerpt %}<meta itemprop="description" content="{{ page.excerpt | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
     {% if page.date %}<meta itemprop="datePublished" content="{{ page.date | date: "%B %d, %Y" }}">{% endif %}
@@ -34,6 +34,31 @@ layout: default
           <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].date_label | default: "Published:" }}</strong> <time datetime="{{ page.modified | date: "%Y-%m-%d" }}">{{ page.modified | date: "%B %d, %Y" }}</time></p>
         {% endif %}
         
+        {% if page.collection == 'publications' %}
+          {% assign detail_authors = page.citation | split: ' (' | first | strip_html | replace: 'Zhang, P.', '<strong>Zhang, P.</strong>' %}
+{% assign detail_summary = page.excerpt | split: '<[' | first | strip %}
+{% assign detail_stem = page.path | split: '/' | last | replace: '.markdown', '' | replace: '.md', '' %}
+{% assign detail_bib_path = detail_stem | prepend: '/files/' | append: '.bib' %}
+{% assign detail_bib = site.static_files | where: 'path', detail_bib_path | first %}
+{% assign detail_pubmed = page.pubmedurl | default: page.pubmed %}
+{% unless detail_pubmed %}
+  {% if page.excerpt contains 'https://pubmed.ncbi.nlm.nih.gov/' %}
+    {% assign detail_pmid = page.excerpt | split: 'https://pubmed.ncbi.nlm.nih.gov/' | last | split: ')' | first %}
+    {% assign detail_pubmed = detail_pmid | prepend: 'https://pubmed.ncbi.nlm.nih.gov/' %}
+  {% endif %}
+{% endunless %}
+
+          {% if page.citation %}<p class="publication-authors">{{ detail_authors }}</p>{% endif %}
+          <p class="publication-venue">{% if page.venue %}<em>{{ page.venue }}</em>{% endif %}{% if page.date %}{% if page.venue %} · {% endif %}{{ page.date | date: '%Y' }}{% endif %}</p>
+          <div class="publication-links" aria-label="Publication resources">
+  {% if page.paperurl %}<a href="{{ page.paperurl | escape }}">Article<span class="sr-only">: {{ page.title | strip_html | escape }}</span></a>{% endif %}
+  {% if page.bibtexurl %}<a href="{{ page.bibtexurl | relative_url }}">BibTeX</a>{% elsif detail_bib %}<a href="{{ detail_bib_path | relative_url }}">BibTeX</a>{% endif %}
+  {% if detail_pubmed %}<a href="{{ detail_pubmed | escape }}">PubMed</a>{% endif %}
+  {% if page.codeurl %}<a href="{{ page.codeurl | escape }}">Code</a>{% endif %}
+  {% if page.pdfurl %}<a href="{{ page.pdfurl | relative_url }}">PDF</a>{% endif %}
+</div>
+          {% if page.citation %}<details class="publication-citation"><summary>Full citation</summary><div>{{ page.citation }}</div></details>{% endif %}
+        {% else %}
         {% if page.collection == 'teaching' %}
           <p> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif page.venue and page.date %}
@@ -49,11 +74,14 @@ layout: default
           <p>Recommended citation: {{ page.citation }} </p>
         {% endif %}
     
+
+        {% endif %}
         </header>
       {% endunless %}
 
       <section class="page__content" itemprop="text">
         {{ content }}
+        {% if page.collection == 'publications' %}<p class="publication-back"><a href="{{ '/publications/' | relative_url }}">Back to all publications</a></p>{% endif %}
         {% if page.link %}<div><a href="{{ page.link }}" class="btn">{{ site.data.ui-text[site.locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}
       </section>
 

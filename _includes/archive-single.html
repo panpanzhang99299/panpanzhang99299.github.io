@@ -1,3 +1,32 @@
+{% if post.collection == 'publications' %}
+{% assign publication_authors = post.citation | split: ' (' | first | strip_html | replace: 'Zhang, P.', '<strong>Zhang, P.</strong>' %}
+{% assign publication_summary = post.excerpt | split: '<[' | first | strip %}
+{% assign publication_stem = post.path | split: '/' | last | replace: '.markdown', '' | replace: '.md', '' %}
+{% assign publication_bib_path = publication_stem | prepend: '/files/' | append: '.bib' %}
+{% assign publication_bib = site.static_files | where: 'path', publication_bib_path | first %}
+{% assign publication_pubmed = post.pubmedurl | default: post.pubmed %}
+{% unless publication_pubmed %}
+  {% if post.excerpt contains 'https://pubmed.ncbi.nlm.nih.gov/' %}
+    {% assign publication_pmid = post.excerpt | split: 'https://pubmed.ncbi.nlm.nih.gov/' | last | split: ')' | first %}
+    {% assign publication_pubmed = publication_pmid | prepend: 'https://pubmed.ncbi.nlm.nih.gov/' %}
+  {% endif %}
+{% endunless %}
+
+<article class="publication-entry" itemscope itemtype="https://schema.org/ScholarlyArticle">
+  <h3 class="publication-title" itemprop="headline"><a href="{{ post.url | relative_url }}">{{ post.title | markdownify | remove: '<p>' | remove: '</p>' }}</a></h3>
+  {% if post.citation %}<p class="publication-authors">{{ publication_authors }}</p>{% endif %}
+  <p class="publication-venue">{% if post.venue %}<em>{{ post.venue }}</em>{% endif %}{% if post.date %}{% if post.venue %} · {% endif %}{{ post.date | date: '%Y' }}{% endif %}</p>
+  {% if publication_summary != empty %}<div class="publication-summary" itemprop="description">{{ publication_summary | markdownify }}</div>{% endif %}
+  <div class="publication-links" aria-label="Publication resources">
+  {% if post.paperurl %}<a href="{{ post.paperurl | escape }}">Article<span class="sr-only">: {{ post.title | strip_html | escape }}</span></a>{% endif %}
+  {% if post.bibtexurl %}<a href="{{ post.bibtexurl | relative_url }}">BibTeX</a>{% elsif publication_bib %}<a href="{{ publication_bib_path | relative_url }}">BibTeX</a>{% endif %}
+  {% if publication_pubmed %}<a href="{{ publication_pubmed | escape }}">PubMed</a>{% endif %}
+  {% if post.codeurl %}<a href="{{ post.codeurl | escape }}">Code</a>{% endif %}
+  {% if post.pdfurl %}<a href="{{ post.pdfurl | relative_url }}">PDF</a>{% endif %}
+</div>
+  {% if post.citation %}<details class="publication-citation"><summary>Full citation</summary><div>{{ post.citation }}</div></details>{% endif %}
+</article>
+{% else %}
 {% include base_path %}
 
 {% if post.header.teaser %}
@@ -62,3 +91,5 @@
 
   </article>
 </div>
+
+{% endif %}

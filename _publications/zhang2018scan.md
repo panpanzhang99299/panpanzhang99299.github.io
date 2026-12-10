@@ -3,8 +3,8 @@ title: "Scan statistics on graphs and networks"
 collection: publications
 permalink: /publication/zhang2018scan
 excerpt: 'This is an article surveying scan statistics on graphs and networks. Theories and methodologies of constructing scan statistics 
-for both static and dynamic graphs are reviewed. Several popular convex approximation algorithms for computing scan statistics are reviewed
-as well.'
+  for both static and dynamic graphs are reviewed. Several popular convex approximation algorithms for computing scan statistics are reviewed
+  as well.'
 date: 2017-11-02
 venue: 'Handbook of Scan Statistics'
 paperurl: 'https://doi.org/10.1007/978-1-4614-8414-1_43-1'

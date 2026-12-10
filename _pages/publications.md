@@ -7,44 +7,6 @@ author_profile: true
 
 {% include base_path %}
 
-<style>
-.publications-page {
-  --publications-accent: #011F5B;
-  --publications-rule: rgba(1, 31, 91, .16);
-}
-
-.publications-page .publications-intro {
-  margin-bottom: 1.5rem;
-}
-
-.publications-page .publications-years {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .5rem 1rem;
-  margin-bottom: 2rem;
-}
-
-.publications-page .publications-year {
-  margin: 2.25rem 0 1.25rem;
-  padding-bottom: .5rem;
-  border-bottom: 1px solid var(--publications-rule);
-  color: var(--publications-accent);
-  font-size: 1.35em;
-  line-height: 1.35;
-  scroll-margin-top: 5rem;
-}
-
-.publications-page .publications-year:first-of-type {
-  margin-top: 0;
-}
-
-@media (max-width: 600px) {
-  .publications-page .publications-years {
-    gap: .5rem .85rem;
-  }
-}
-</style>
-
 {% assign publications = site.publications | sort: "date" | reverse %}
 {% assign scholar_url = site.author.googlescholar %}
 

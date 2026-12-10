@@ -3,15 +3,15 @@ title: "Clique-based method for social network clustering"
 collection: publications
 permalink: /publication/ouyang2020clique
 excerpt: 'In this paper, we developed a clique-based method for social network clustering. 
-A new index evaluating the quality of clustering results was proposed alongside an algorithm for inference. 
-A statistical procedure of controlling under- and over-clustering was practically introduced. Simulation studies
-were carried out using stochastic blockmodels.'
+  A new index evaluating the quality of clustering results was proposed alongside an algorithm for inference.
+  A statistical procedure of controlling under- and over-clustering was practically introduced. Simulation studies
+  were carried out using stochastic blockmodels.'
 date: 2019-04-02
 venue: 'Journal of Classification'
 paperurl: 'https://doi.org/10.1007/s00357-019-9310-5'
 citation: 'Ouyang, G., Dey, D. K. and Zhang, P. (2020). 
-&quot;Clique-based method for social network clustering.&quot; 
-<i>Journal of Classification</i>, <b>37</b>(1), 254--274.'
+  &quot;Clique-based method for social network clustering.&quot;
+  <i>Journal of Classification</i>, <b>37</b>(1), 254--274.'
 ---
 In this article, we develop a clique-based method for social network clustering. 
 We introduce a new index to evaluate the quality of clustering results, and propose an efficient algorithm based on 

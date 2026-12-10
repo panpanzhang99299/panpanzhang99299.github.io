@@ -3,9 +3,9 @@ title: "Directed hybrid random networks mixing preferential attachment with unif
 collection: publications
 permalink: /publication/wang2022directed
 excerpt: 'In this paper, we considered a directed hybrid random network mixing preferential attahcment (PA) rules with
-uniform attachment (UA) rules. We proved that this class of hybrid networks would have lighter distributional tails than directed
-PA networks. For inference, two parameter estimation schemes were developed, and justified by simulations. A real network
-data application showed that the proposed network model provided a better fit than pure PA model.'
+  uniform attachment (UA) rules. We proved that this class of hybrid networks would have lighter distributional tails than directed
+  PA networks. For inference, two parameter estimation schemes were developed, and justified by simulations. A real network
+  data application showed that the proposed network model provided a better fit than pure PA model.'
 date: 2022-04-23
 venue: 'Annals of the Institute of Statistical Mathematics'
 paperurl: 'https://doi.org/10.1007/s10463-022-00827-5'

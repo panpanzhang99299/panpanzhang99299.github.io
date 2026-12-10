@@ -3,12 +3,12 @@ title: "Characterizing several properties of high-dimensional random Apollonian 
 collection: publications
 permalink: /publication/zhang2020characterizing
 excerpt: 'In this paper, we investigate several properties of high-dimensional random Apollonian networks, 
-including two types of degree profiles, the small-world effect, sparsity and three distance-based metrics.'
+  including two types of degree profiles, the small-world effect, sparsity and three distance-based metrics.'
 date: 2020-12-16
 venue: 'Journal of Complex Networks'
 paperurl: 'https://doi.org/10.1093/comnet/cnaa038'
 citation: 'Zhang, P. (2020). &quot;Characterizing several properties of high-dimensional random Apollonian networks.&quot; 
-<i>Journal of Complex Networks</i>, <b>8</b>(4), cnaa038.'
+  <i>Journal of Complex Networks</i>, <b>8</b>(4), cnaa038.'
 ---
 In this article, we investigate several properties of high-dimensional random Apollonian networks, including two types of degree profiles, 
 the small-world effect (clustering property), sparsity and three distance-based metrics. The characterizations of the degree profiles are 

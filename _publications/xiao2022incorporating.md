@@ -3,13 +3,13 @@ title: "Incorporating auxiliary information in betweenness measure for input–o
 collection: publications
 permalink: /publication/xiao2022incorporating
 excerpt: 'In this paper, we proposed a novel betweenness measure incorporating auxiliary information in the computation. The proposed measure has a practical economic interpretation, and helps
-accurately identify key sectors of input-output netowrks, which provides insights for policy makers. The implementation of our mathod is publicly available in an R package [ionet](https://github.com/Carol-seven/ionet).'
+  accurately identify key sectors of input-output netowrks, which provides insights for policy makers. The implementation of our mathod is publicly available in an R package [ionet](https://github.com/Carol-seven/ionet).'
 date: 2022-12-01
 venue: 'Physica A: Statistical Mechanics and its Applications'
 paperurl: 'https://doi.org/10.1016/j.physa.2022.128200'
 citation: 'Xiao, S., Yan, J. and Zhang, P. (2022). 
-&quot;Incorporating auxiliary information in betweenness measure for input–output networks.&quot; 
-<i>Physica A: Statistical Mechanics and its Applications</i>, <b>607</b>, 128200.'
+  &quot;Incorporating auxiliary information in betweenness measure for input–output networks.&quot;
+  <i>Physica A: Statistical Mechanics and its Applications</i>, <b>607</b>, 128200.'
 ---
 The betweenness centrality plays an important role in input–output analysis. Existing betweenness measures are mostly defined based on the intermediate flow network, without accounting for node-level 
 information which can be of great value in some applications. Here we propose a novel betweenness centrality measure that incorporates available node-specific auxiliary information for weighted, directed 

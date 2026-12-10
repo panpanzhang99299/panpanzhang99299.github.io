@@ -3,14 +3,14 @@ title: "Functional data analysis: An application to COVID‐19 data in the Unite
 collection: publications
 permalink: /publication/tang2022functional
 excerpt: 'In this paper, we conducted an analysis of the COVID-19 data in the United States in 2020 via functional
-data analysis methods, including functional principal component analysis methods, functional canonical correlation
-analysis methods, an EM based clustering algorithm and a functional time series model used for forecasting.'
+  data analysis methods, including functional principal component analysis methods, functional canonical correlation
+  analysis methods, an EM based clustering algorithm and a functional time series model used for forecasting.'
 date: 2022-06-01
 venue: 'Quantitative Biology'
 paperurl: 'https://doi.org/10.15302/J-QB-022-0300'
 citation: 'Tang, C., Wang, T. and Zhang, P. (2022). 
-&quot;Functional data analysis: An application to COVID‐19 data in the United States in 2020.&quot; 
-<i>Quantitative Biology</i>, <b>10</b>(2), 172--187.'
+  &quot;Functional data analysis: An application to COVID‐19 data in the United States in 2020.&quot;
+  <i>Quantitative Biology</i>, <b>10</b>(2), 172--187.'
 ---
 Background: In this paper, we conduct an analysis of the COVID-19 data in the United States in 2020 via functional 
 data analysis methods. Through this research, we investigate the effectiveness of the practice of public health 
