@@ -1,9 +1,9 @@
 ---
 title: "Characterizations of Dynamic Preferential Attachment Networks"
 collection: talks
-type: "conference presentation"
+type: "Invited speaker"
 permalink: /talks/iwap2018
 venue: "The 9th International Workshop on Applied Probability (JSM) 2018"
-date: 2018-06-19
+year: "2018"
 location: "Budapest, Hungary"
 ---

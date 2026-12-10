@@ -5,12 +5,47 @@ permalink: /talks/
 author_profile: true
 ---
 
-{% if site.talkmap_link == true %}
+<style>
+.talks-page .talk-years { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin: 0 0 1.75rem; }
+.talks-page .talk-year { color: #011F5B; border-bottom: 1px solid rgba(1, 31, 91, .16); padding-bottom: .4rem; scroll-margin-top: 5rem; }
+.talks-page .talk-entry { padding: 1rem 0; border-bottom: 1px solid rgba(1, 31, 91, .16); }
+.talks-page .talk-entry:last-child { border-bottom: 0; }
+.talks-page .talk-title { margin: 0 0 .35rem; font-size: 1.05em; line-height: 1.4; }
+.talks-page .talk-entry p { margin: 0 0 .35rem; }
+</style>
 
-<p style="text-decoration:underline;"><a href="/talkmap.html">See a map of all the places I've given a talk!</a></p>
+{% assign talks = site.talks | sort: "title" %}
+{% capture year_list -%}
+  {%- for post in talks -%}
+    {%- assign fallback_year = post.date | date: "%Y" -%}{{- post.year | default: fallback_year | default: "Undated" -}}|
+  {%- endfor -%}
+{%- endcapture %}
+{% assign years = year_list | split: "|" | uniq | sort | reverse %}
 
-{% endif %}
+<div class="talks-page">
+  <p>Browse my invited talks, contributed presentations, and posters by year.</p>
+  {% if site.talkmap_link %}
+    <p><a href="{{ '/talkmap.html' | relative_url }}">View the talk map</a></p>
+  {% endif %}
 
-{% for post in site.talks reversed %}
-  {% include archive-single-talk.html %}
-{% endfor %}
+  {% if years.size > 0 %}
+    <nav class="talk-years" aria-label="Presentation years">
+      {% for year in years %}
+        <a href="#talks-{{ year | slugify }}">{{ year }}</a>
+      {% endfor %}
+    </nav>
+
+    {% for year in years %}
+      <section aria-labelledby="talks-{{ year | slugify }}">
+        <h2 class="talk-year" id="talks-{{ year | slugify }}">{{ year }}</h2>
+        {% for post in talks %}
+          {% assign fallback_year = post.date | date: "%Y" %}
+          {% assign talk_year = post.year | default: fallback_year | default: "Undated" %}
+          {% if talk_year == year %}
+            {% include archive-single-talk.html %}
+          {% endif %}
+        {% endfor %}
+      </section>
+    {% endfor %}
+  {% endif %}
+</div>

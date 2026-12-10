@@ -1,10 +1,10 @@
 ---
 title: "Statistical Methods for Dealing with Missing Data in Longitudinal Studies"
 collection: talks
-type: "conference presentation"
+type: "Contributed speaker"
 permalink: /talks/jsm2020
 venue: "Joint Statistical Meetings (JSM) 2020"
-date: 2020-08-05
+year: "2020"
 location: "virtual conference"
 ---
 

@@ -1,10 +1,10 @@
 ---
 title: "Communitity Detection in Social Networks"
 collection: talks
-type: "symposium presentation"
+type: "Invited speaker"
 permalink: /talks/ness2019
 venue: "The 33rd New England Statistics Symposium (NESS)"
-date: 2019-05-17
+year: "2019"
 location: "Hartford, CT, USA"
 ---
 
