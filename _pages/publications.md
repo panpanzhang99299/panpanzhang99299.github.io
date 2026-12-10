@@ -52,8 +52,7 @@ author_profile: true
 
   <div class="publications-intro">
     <p>
-      Browse my publications by year. Select a title for a research
-      summary and links to the article and citation files, where available.
+      Browse my publications by year.
     </p>
 
     {% if scholar_url and scholar_url != empty %}
