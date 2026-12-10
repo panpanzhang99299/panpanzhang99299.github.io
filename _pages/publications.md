@@ -52,7 +52,9 @@ author_profile: true
 
   <div class="publications-intro">
     <p>
-      Browse my publications by year.
+      My publications span statistical methodology, machine learning and deep learning, and biomedical and clinical applications. 
+      My methodological work includes network analysis, longitudinal data analysis, and causal inference, with applications in 
+      neuroimaging, aging, and neurodegenerative diseases. Browse the publications below by year.
     </p>
 
     {% if scholar_url and scholar_url != empty %}
