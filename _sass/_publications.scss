@@ -1,0 +1,64 @@
+// Publication index and detail pages. Links inherit the site's theme colors.
+.publications-page,
+.publication-detail {
+  --publications-accent: #011F5B;
+  --publications-rule: rgba(1, 31, 91, .16);
+
+  .publication-authors { margin: 0 0 .4rem; line-height: 1.6; }
+  .publication-venue { margin: 0 0 .8rem; }
+  .publication-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .45rem 1.1rem;
+    margin: .8rem 0;
+    font-weight: 600;
+    a { overflow-wrap: anywhere; }
+  }
+  .publication-citation {
+    margin: .75rem 0 0;
+    font-size: .9em;
+    summary {
+      display: list-item;
+      width: fit-content;
+      cursor: pointer;
+      text-decoration: underline;
+      text-underline-offset: .15em;
+    }
+    > div { margin-top: .65rem; line-height: 1.6; overflow-wrap: anywhere; }
+  }
+}
+.publications-page {
+  .publications-intro { margin-bottom: 1.5rem; }
+  .publications-years { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin-bottom: 2rem; }
+  .publications-year {
+    margin: 2.25rem 0 0;
+    padding-bottom: .6rem;
+    border-bottom: 2px solid var(--publications-rule);
+    color: var(--publications-accent);
+    font-size: 1.35em;
+    line-height: 1.35;
+    scroll-margin-top: 5rem;
+  }
+  .publications-year:first-of-type { margin-top: 0; }
+  .publication-entry {
+    padding: 1.5rem 0;
+    border-bottom: 1px solid var(--publications-rule);
+  }
+  .publication-entry:last-child { border-bottom: 0; }
+  .publication-title { margin: 0 0 .6rem; font-size: 1.1em; line-height: 1.4; }
+  .publication-summary p { margin: .75rem 0; line-height: 1.65; }
+}
+.publication-detail {
+  .page__title { line-height: 1.3; }
+  .page__content {
+    h1, h2, h3 { color: var(--publications-accent); }
+    // Legacy navigation buttons remain in the source; resource links above replace them.
+    .IPbutton { display: none; }
+  }
+  .publication-citation { margin-bottom: 1.5rem; }
+  .publication-back { margin-top: 2rem; }
+}
+@media (max-width: 600px) {
+  .publications-page .publication-entry { padding: 1.25rem 0; }
+  .publications-page .publications-years { gap: .5rem .85rem; }
+}
