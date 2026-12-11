@@ -1,5 +1,5 @@
 ---
-title: "STAT 2215Q: Introduction to Statistics I"
+title: "STAT 2215Q: Introduction to Statistics II"
 collection: teaching
 type: "Undergraduate course"
 permalink: /teaching/stat2215q

@@ -5,8 +5,54 @@ permalink: /teaching/
 author_profile: true
 ---
 
-{% include base_path %}
+<style>
+.teaching-index .teaching-institution {
+  margin: 1.75rem 0 .75rem;
+  padding-bottom: .4rem;
+  border-bottom: 1px solid rgba(1, 31, 91, .16);
+  color: #011F5B;
+}
+.teaching-index .teaching-courses {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.teaching-index .teaching-course {
+  padding: .8rem 0;
+  border-bottom: 1px solid rgba(1, 31, 91, .12);
+}
+.teaching-index .teaching-course:last-child { border-bottom: 0; }
+.teaching-index .teaching-course h3 { margin: 0 0 .3rem; font-size: 1.05em; line-height: 1.4; }
+.teaching-index .teaching-course p { margin: 0; }
+</style>
 
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+{% assign courses = site.teaching | sort: "date" | reverse %}
+{% assign institutions = courses | group_by: "venue" %}
+
+<div class="teaching-index">
+  {% for institution in institutions %}
+    {% assign institution_name = institution.name | split: ", Department of " | first | default: "Other Courses" %}
+    <section aria-labelledby="teaching-{{ institution_name | slugify }}">
+      <h2 class="teaching-institution" id="teaching-{{ institution_name | slugify }}">{{ institution_name | escape }}</h2>
+      <ul class="teaching-courses">
+        {% for course in institution.items %}
+          {% assign semesters = course.semesters %}
+          {% unless semesters %}
+            {% comment %}Older course pages list their semesters in the first bold line.{% endcomment %}
+            {% if course.content contains '<strong>' %}
+              {% assign semesters = course.content | split: '<strong>' | slice: 1 | first | split: '</strong>' | first %}
+            {% elsif course.content contains '**' %}
+              {% assign semesters = course.content | split: '**' | slice: 1 | first %}
+            {% endif %}
+          {% endunless %}
+          <li class="teaching-course">
+            <h3><a href="{{ course.url | relative_url }}">{{ course.title | escape }}</a></h3>
+            {% if course.type or semesters %}
+              <p>{% if course.type %}{{ course.type | escape }}{% endif %}{% if course.type and semesters %} · {% endif %}{{ semesters | escape }}</p>
+            {% endif %}
+          </li>
+        {% endfor %}
+      </ul>
+    </section>
+  {% endfor %}
+</div>
