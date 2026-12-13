@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 <style>
-.web-cv .cv-download {
+.web-cv .cv-pdf-link {
   display: inline-block;
   margin: .25rem 0 .75rem;
   padding: .65rem .9rem;
@@ -35,7 +35,7 @@ redirect_from:
 </style>
 
 <div class="web-cv">
-  <p><a class="cv-download" href="{{ '/files/CV_PanpanZhang.pdf' | relative_url }}" download>Download full CV (PDF)</a></p>
+  <p><a class="cv-pdf-link" href="{{ '/files/CV_PanpanZhang.pdf' | relative_url }}" target="_blank" rel="noopener">View full CV (PDF, opens in a new tab)</a></p>
 
   <section class="cv-section" aria-labelledby="cv-appointments">
     <h2 id="cv-appointments">Academic Appointments</h2>
