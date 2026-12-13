@@ -1,67 +1,87 @@
 ---
 layout: archive
-title: ""
+title: "Curriculum Vitae"
 permalink: /cv/
 author_profile: true
 redirect_from:
   - resume
 ---
 
-{% include base_path %}
+<style>
+.web-cv .cv-download {
+  display: inline-block;
+  margin: .25rem 0 .75rem;
+  padding: .65rem .9rem;
+  border: 1px solid currentColor;
+  border-radius: .25rem;
+  font-weight: 600;
+}
+.web-cv .cv-section { margin-top: 1.65rem; }
+.web-cv .cv-section h2 {
+  margin: 0 0 .65rem;
+  padding-bottom: .4rem;
+  border-bottom: 1px solid rgba(1, 31, 91, .16);
+  color: #011F5B;
+}
+.web-cv .cv-section li { margin-bottom: .5rem; }
+.web-cv .cv-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+</style>
 
-[Curriculum Vitae](../files/CV_PanpanZhang.pdf)
-======
+<div class="web-cv">
+  <p><a class="cv-download" href="{{ '/files/CV_PanpanZhang.pdf' | relative_url }}" download>Download full CV (PDF)</a></p>
 
-Education
-======
-* M.A. in Mathematics, Wake Forest University, 2012
-* Ph.D. in Statistics, George Washington University, 2016
+  <section class="cv-section" aria-labelledby="cv-appointments">
+    <h2 id="cv-appointments">Academic Appointments</h2>
+    <ul>
+      <li><strong>Assistant Professor of Biostatistics (tenure track)</strong>, Vanderbilt University School of Medicine, 2022–present</li>
+      <li><strong>Assistant Professor of Neurology (secondary appointment)</strong>, Vanderbilt University School of Medicine, 2022–present</li>
+      <li><strong>Co-Leader, Data Management &amp; Statistics Core</strong>, Vanderbilt Alzheimer’s Disease Research Center, 2024–present</li>
+      <li><strong>Affiliate Faculty in Biostatistics</strong>, Vanderbilt Memory &amp; Alzheimer’s Center, 2022–present</li>
+      <li><strong>Postdoctoral Researcher</strong>, Department of Biostatistics, Epidemiology and Informatics, Perelman School of Medicine, University of Pennsylvania, 2018–2022</li>
+      <li><strong>Visiting Assistant Professor of Statistics</strong>, University of Connecticut, 2016–2018</li>
+    </ul>
+  </section>
 
-Work Experience
-======
-* Visiting Assistant Professor, Department of Statistics, University of Connecticut, 2016 -- 2018
-* Postdoctoral Researcher, Department of Biostatistics, Epidemiology and Informatics, University of Pennsylvania, 2018 -- 2022
-* Assistant Professor, Department of Biostatistics, Vanderbilt University Medical Center, 2022 -- present
-* Assistant Professor, Vanderbilt Memory & Alzheimer's Center, Vanderbilt University Medical Center, 2022 -- present
+  <section class="cv-section" aria-labelledby="cv-education">
+    <h2 id="cv-education">Education</h2>
+    <ul>
+      <li><strong>Ph.D. in Statistics</strong>, George Washington University, 2016</li>
+      <li><strong>M.A. in Mathematics</strong>, Wake Forest University, 2012</li>
+    </ul>
+  </section>
 
-Publications
-======
-  <ul>{% for post in site.publications %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks %}
-    {% include archive-single-talk-cv.html %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Referee Services
-======
-* Annals of the Institute of Statistical Mathematics
-* Advances in Applied Probability
-* Applied Artificial Intelligence
-* BMJ Open
-* Communications in Statistics---Theory and Methods
-* Contemporary Clinical Trials Communications
-* Enviromental and Ecological Statistics
-* Epidemiology & Infection
-* Frontiers in Neurosciences
-* Journal of Alzheimer's Disease
-* Journal of Applied Probability
-* Journal of Applied Statistics
-* Journal of Computational Science
-* Journal of Data Science
-* Methodology and Computing in Applied Probability
-* Physica A: Statistical Mechanics and its Applications
-* Probability in the Engineering and Informational Sciences
-* Random Structure and Algorithms
-* Statistics and Its Interface
-* Statistics in Biosciences
-* Statistics and Probability Letters
+  <section class="cv-section" aria-labelledby="cv-honors">
+    <h2 id="cv-honors">Selected Honors</h2>
+    <ul>
+      <li>Elected Member, International Statistical Institute, 2026</li>
+      <li>VICTR Art Wheeler Studio Award, 2025</li>
+      <li>Research Education Component Scholar, Vanderbilt Alzheimer’s Disease Research Center, 2025 (renewed in 2026)</li>
+    </ul>
+  </section>
+
+  <section class="cv-section" aria-labelledby="cv-service">
+    <h2 id="cv-service">Selected Professional Service</h2>
+    <ul>
+      <li>Program Chair, ASA Interest Group on Statistics and Data Science in Aging, 2026–2027</li>
+      <li>Associate Editor, <em>Methodology and Computing in Applied Probability</em>, since 2023</li>
+      <li>Associate Editor, <em>Journal of Data Science</em>, since 2020</li>
+    </ul>
+  </section>
+
+  <nav class="cv-section" aria-labelledby="cv-work">
+    <h2 id="cv-work">Research and Teaching</h2>
+    <ul class="cv-links">
+      <li><a href="{{ '/publications/' | relative_url }}">Publications</a></li>
+      <li><a href="{{ '/software/' | relative_url }}">Software</a></li>
+      <li><a href="{{ '/talks/' | relative_url }}">Talks</a></li>
+      <li><a href="{{ '/teaching/' | relative_url }}">Teaching</a></li>
+    </ul>
+  </nav>
+</div>
