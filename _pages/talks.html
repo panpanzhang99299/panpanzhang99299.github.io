@@ -6,6 +6,7 @@ author_profile: true
 ---
 
 <style>
+.talks-page .talk-map-link { display: inline-block; padding: .45rem .75rem; border: 1px solid currentColor; border-radius: .25rem; font-weight: 600; }
 .talks-page .talk-years { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin: 0 0 1.75rem; }
 .talks-page .talk-year { color: #011F5B; border-bottom: 1px solid rgba(1, 31, 91, .16); padding-bottom: .4rem; scroll-margin-top: 5rem; }
 .talks-page .talk-entry { padding: 1rem 0; border-bottom: 1px solid rgba(1, 31, 91, .16); }
@@ -24,9 +25,7 @@ author_profile: true
 
 <div class="talks-page">
   <p>I’ve presented my research at conferences, departmental seminars, and workshops. Browse my presentations by year below.</p>
-  {% if site.talkmap_link %}
-    <p><a href="{{ '/talkmap.html' | relative_url }}">View the talk map</a></p>
-  {% endif %}
+  <p><a class="talk-map-link" href="{{ '/talkmap/map.html' | relative_url }}">Explore the Talk Map</a></p>
 
   {% if years.size > 0 %}
     <nav class="talk-years" aria-label="Presentation years">

@@ -115,7 +115,6 @@ redirect_from:
 <li><strong>Primary email:</strong> <a href="mailto:panpan.zhang@vumc.org">panpan (dot) zhang (at) vumc (dot) org</a></li>
 <li><strong>Alternate email:</strong> <a href="mailto:panpan.zhang.1@vanderbilt.edu">panpan (dot) zhang (dot) 1 (at) vanderbilt (dot) edu</a></li>
 </ul>
-<p><a href="https://panpan-zhang.com/talkmap/map.html">My Footprints</a></p>
 </section>
 
 <section id="acknowledgment" aria-labelledby="acknowledgment-heading" class="home-acknowledgment">
